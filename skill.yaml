@@ -1,0 +1,4 @@
+name: check_before_absolute_verdict
+title: Check Before an Absolute Verdict
+description: Check alternative routes, actual specs and measurement method before declaring something impossible, absent, blocked or fully fixed, whenever that verdict would close off further work.
+category: Work and knowledge
